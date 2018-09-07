@@ -2,7 +2,7 @@
 
 ## Curriculum Review Tool
 * [Overview](../wiki/crtool-overview)
-* [Install/Setup](../wiki/crtool-setup)
+* [Install/Setup](https://github.com/cfpb/teachers-digital-platform/blob/master/teachers_digital_platform/crtool/INSTALL.md)
 * [Edit Content](../wiki/crtool-edit-content)
 
 ## Building Block Tool

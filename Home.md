@@ -2,3 +2,5 @@ _Welcome to the Teachers-Digital-Platform wiki! Use the sidebar to navigate thro
 
 ## Project Description
 The Teacher Digital Platform (TDP) will be a new section within the existing cf.gov website to promote the CFPB's financial education building blocks research. It will offer teachers resources to assist them with instructing students in K-12 grades on financial education topics.
+
+[Visit the online](https://www.consumerfinance.gov/practitioner-resources/youth-financial-education/)

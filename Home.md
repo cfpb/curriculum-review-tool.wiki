@@ -5,4 +5,4 @@ The Teacher Digital Platform (TDP) will be a new section within the existing cf.
 
 ## Links
 * [Visit the online Overview](https://www.consumerfinance.gov/practitioner-resources/youth-financial-education/)
-* [See The README File](https://github.com/cfpb/teachers-digital-platform/blob/master/README.md)
+* [See the README file](https://github.com/cfpb/teachers-digital-platform/blob/master/README.md)

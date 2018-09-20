@@ -1,4 +1,7 @@
 ![Customer Review Tool Dimensions](https://github.cfpb.gov/raw/teachers-digital-platform/tdp-phase1-design/master/images/DimensionButtons.png)
+
+![](https://github.cfpb.gov/raw/teachers-digital-platform/tdp-phase1-design/master/images/DimensionButtons.png)
+
 ## Links
 * [(Live) Curriculum Review Tool Overview](https://www.consumerfinance.gov/practitioner-resources/youth-financial-education/curriculum-review)
 * [(Live) Curriculum Review Tool Online Application](https://www.consumerfinance.gov/practitioner-resources/youth-financial-education/curriculum-review/before-you-begin/)

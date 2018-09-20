@@ -1,4 +1,7 @@
-![Customer Review Tool Dimensions](https://github.cfpb.gov/raw/teachers-digital-platform/tdp-phase1-design/master/images/DimensionButtons.png)
+## Customer Review Tool 
+Reviewing youth financial education curricula
+* This review tool can help you decide which financial education curriculum best suits the needs of your students and classrooms and help curriculum developers evaluate strengths and gaps in their materials.
+* Below is a view of the 4 Dimensions used
 
 
 ## Links

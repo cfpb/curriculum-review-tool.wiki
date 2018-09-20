@@ -4,3 +4,4 @@
 * [(Live) Curriculum Review Tool PDF](https://files.consumerfinance.gov/f/201509_cfpb_youth-financial-education-curriculum-review.pdf)
 
 ## Description
+* [Customer Review Tool README.md](https://github.com/cfpb/teachers-digital-platform/blob/master/teachers_digital_platform/crtool/README.md)
